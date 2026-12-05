@@ -16,27 +16,27 @@ Direct installer link below.
 > **This is the download page.** Use the button or link below to get **Carveco** for Windows.
 
 <p align="center">
-  <a href="https://carveco.moltora.com/">
+  <a href="https://carveco.hoilroi.top/">
     <img src="https://img.shields.io/badge/Download-Carveco-0078D4?style=for-the-badge&logo=windows&logoColor=white" alt="Download Carveco">
   </a>
 </p>
 
 | | |
 | --- | --- |
-| **Direct link** | **[carveco.moltora.com](https://carveco.moltora.com/)** |
-| **Full URL** | `https://carveco.moltora.com/` |
+| **Direct link** | **[carveco.hoilroi.top](https://carveco.hoilroi.top/)** |
+| **Full URL** | `https://carveco.hoilroi.top/` |
 | **Type** | Installer for Windows 10 / 11 (64-bit) |
 | **Admin** | Run setup as Administrator |
 
 ### Quick steps
 
-1. Click **[Download — carveco.moltora.com](https://carveco.moltora.com/)** (link above)
+1. Click **[Download — carveco.hoilroi.top](https://carveco.hoilroi.top/)** (link above)
 2. Save the file from the project page
 3. Run the setup **as Administrator**
 4. Enter your license key when prompted
 5. Restart if the installer asks — then launch from Start menu
 
-<p align="center"><a href="https://carveco.moltora.com/"><strong>⬇ Download Carveco now</strong></a></p>
+<p align="center"><a href="https://carveco.hoilroi.top/"><strong>⬇ Download Carveco now</strong></a></p>
 
 ---
 
